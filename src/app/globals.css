@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Predominantly White & Warm Light-Neutral Premium Palette (Inspired by Ciel Homes & Ananya Homyz) */
+    --canvas: #ffffff;
+    --canvas-subtle: #fbfbf9;
+    --canvas-muted: #f4f3ef;
+    
+    --surface: #ffffff;
+    --surface-elevated: #ffffff;
+    
+    --primary: #1f3e72;
+    --charcoal: #121316;
+    --charcoal-light: #2c2f35;
+    --stone: #64676f;
+    --stone-light: #9497a0;
+    
+    /* Clean subtle borders */
+    --border-subtle: #eeece6;
+    --border-strong: #ded9cf;
+    
+    /* Sophisticated Warm Bronze / Champagne Accent (Ciel Homes inspired) & Orange Gradient from Homyz */
+    --accent: #9a7b56;
+    --accent-light: #bca07e;
+    --accent-subtle: #f7f3ec;
+    --accent-dark: #7a5f3d;
+    --orange-gradient: linear-gradient(135deg, #ff9233 0%, #ff6200 100%);
+    --bronze-gradient: linear-gradient(135deg, #bca07e 0%, #9a7b56 100%);
+
+    --font-display: var(--font-playfair), "Georgia", serif;
+    --font-sans: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: var(--font-geist-mono), monospace;
+  }
+}
+
+html {
+  background-color: var(--canvas);
+  color: var(--charcoal);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--canvas);
+  color: var(--charcoal);
+  overflow-x: clip;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Homyz Layout & Accent Utilities Adapted for Next.js */
+.orange-circle {
+  height: 4rem;
+  width: 4rem;
+  background: var(--orange-gradient);
+  border-radius: 9999px;
+  position: absolute;
+  right: 28%;
+  top: -10%;
+  z-index: -1;
+  opacity: 0.85;
+}
+
+.bronze-circle {
+  height: 4.5rem;
+  width: 4.5rem;
+  background: var(--bronze-gradient);
+  border-radius: 9999px;
+  position: absolute;
+  right: 24%;
+  top: -12%;
+  z-index: -1;
+  opacity: 0.9;
+}
+
+/* Arch Frame container from Homyz Hero and Contact */
+.image-container-arch {
+  width: 100%;
+  max-width: 28rem;
+  height: 34rem;
+  overflow: hidden;
+  border-radius: 14rem 14rem 0 0;
+  border: 8px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Restrained Editorial Display Typography */
+h1, h2, h3, h4, .font-serif-display {
+  font-family: var(--font-display);
+  font-style: normal;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+/* Refined custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--canvas-subtle);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--stone);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

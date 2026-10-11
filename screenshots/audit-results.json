@@ -1,0 +1,13 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "overflows": {
+    "desktop-1440": false,
+    "tablet-768": false,
+    "mobile-375": false
+  },
+  "navigationStatus": {
+    "mobileDrawerInteractive": true
+  },
+  "reducedMotionChecked": true
+}
